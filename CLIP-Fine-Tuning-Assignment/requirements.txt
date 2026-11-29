@@ -1,0 +1,22 @@
+# Core
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+datasets>=2.19
+peft>=0.10
+accelerate>=0.30
+
+# Data / metrics / plots
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+
+# Notebook + report
+jupyter
+nbformat
+nbconvert
+ipykernel
+reportlab
+psutil
